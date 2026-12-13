@@ -26,7 +26,7 @@ CODEUP, BOJ : lukas0409
 ### Hi there 👋
 
 ### 대회 출전 기록
-2023 제5회 경상북도교육청 SW-AI 해커톤 M22 'TheSimpLE' **중등부 3위 (지속발전)**   
+2023 제5회 경상북도교육청 SW-AI 해커톤 M22 'TheSimpLE' **중등부 3위 (지속발전상)**   
 2024 제6회 경상북도교육청 SW-AI 해커톤 M21 'NextWave' **중등부 2위 (아이디어상)**      
 2024 SFPC 'rtree1' 최종 순위 121위   
 2025 IRO 한국 본선 (AI 휴봇) '손민준잘생김' 출전   
@@ -35,6 +35,6 @@ CODEUP, BOJ : lukas0409
 2026 제8회 교육 공공데이터 AI 활용대회 ‘Team Andante’ 출전 [(Go To Repository)](https://github.com/Team-Andante/COMPASS)   
 2026 IRO 한국 본선 (Multi-Legged Hurdle) 'Team Presto' 출전   
 2026 IRO 한국 본선 (Physical Computing) 'ASAP' **세계대회 진출권 부여**  
-2026 IRC '터틀봇3 오토레이스' 'Rtree pi' **6위**  
-2026 제8회 경상북도교육청 SW-AI 해커톤 'Team Vivace' 출전 예정  
+2026 IRC '터틀봇3 오토레이스' 'Rtree pi' **장려상 (6위)**  
+2026 제8회 경상북도교육청 SW-AI 해커톤 'Team Vivace' **고등부 3위 (지속발전상)**  
 2026 SFPC 출전 예정
